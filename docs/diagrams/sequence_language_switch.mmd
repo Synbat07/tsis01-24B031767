@@ -1,0 +1,16 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant A as app.js
+    participant D as Dictionaries (en, ru, kk)
+    participant S as localStorage
+    V->>B: Open index.html (optionally with ?lang=ru)
+    B->>A: Load scripts
+    A->>A: Choose language: ?lang= value, else remembered, else default (en)
+    A->>D: Look up strings and lists
+    A->>B: Set html lang, title, meta description, texts, lists
+    V->>A: Click KK, RU or EN
+    A->>D: Look up strings and lists
+    A->>B: Update the page in place (same section, no reload)
+    A->>S: Save selected language
+    A->>B: Update ?lang= in the address bar

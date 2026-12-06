@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Synbat | Personal website</title>
+  <meta name="description" content="Personal website of Synbat: education, subjects, activities, projects and plans.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#intro">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-name" data-i18n="meta.brand">Synbat</span>
+      </a>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.languageGroup">
+          <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-label="KK, Қазақша" aria-pressed="false">KK</button>
+          <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-label="RU, Русский" aria-pressed="false">RU</button>
+          <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-label="EN, English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n="ui.menu">Menu</button>
+      </div>
+    </div>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:ui.navLabel">
+      <ul>
+        <li><a href="#intro" data-i18n="nav.intro">About</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="notice">This site needs JavaScript to show its content in Kazakh, Russian or English. / Сайту нужен JavaScript для показа содержимого на казахском, русском и английском. / Сайт мазмұнын қазақша, орысша және ағылшынша көрсету үшін JavaScript қажет.</p></noscript>
+
+    <section id="intro" data-section="intro" class="hero" aria-labelledby="intro-title">
+      <p class="eyebrow" data-i18n="intro.eyebrow">Studying at KBTU</p>
+      <h1 id="intro-title" data-i18n="intro.title">Hello, I&#39;m Synbat</h1>
+      <p class="lead" data-i18n="intro.lead">I study Information Systems at KBTU. I love drawing and creating things, which is why I am drawn to front-end development and design. I want to build a stable career in IT.</p>
+    </section>
+
+    <section id="education" data-section="education" aria-labelledby="education-title">
+      <h2 id="education-title" data-i18n="sections.education.title">Education</h2>
+      <p class="lead" data-i18n="sections.education.lead">My education: university and previous school.</p>
+      <ul class="cards" data-list="content.education">
+        <li class="card"><h3>KBTU</h3><p class="meta">School of Information Technology and Engineering (SITE)</p><p>I am a student at Kazakh-British Technical University.</p></li>
+        <li class="card"><h3>Information Systems (IS)</h3><p class="meta">Study programme at SITE</p><p>My programme combines programming, software and information systems.</p></li>
+      </ul>
+    </section>
+
+    <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
+      <h2 id="subjects-title" data-i18n="sections.subjects.title">Subjects</h2>
+      <p class="lead" data-i18n="sections.subjects.lead">Selected courses I have completed and what they covered.</p>
+      <ul class="cards" data-list="content.subjects">
+        <li class="card"><h3>Principles of Programming</h3><p>The first course on how programs are written and structured.</p></li>
+        <li class="card"><h3>Algorithms and Data Structures</h3><p>Ways to organise data and solve problems efficiently.</p></li>
+        <li class="card"><h3>Web Development</h3><p>Building web pages and sites for the browser.</p></li>
+        <li class="card"><h3>Object-Oriented Programming (OOP)</h3><p>Designing programs with classes and objects.</p></li>
+      </ul>
+    </section>
+
+    <section id="activities" data-section="activities" aria-labelledby="activities-title">
+      <h2 id="activities-title" data-i18n="sections.activities.title">Activities and interests</h2>
+      <p class="lead" data-i18n="sections.activities.lead">Hobbies, achievements and extracurricular activities.</p>
+      <ul class="cards" data-list="content.activities">
+        <li class="card"><h3>Drawing and creating</h3><p>I like to draw and make things myself, and I enjoy turning ideas into something visual.</p></li>
+        <li class="card"><h3>Front-end and design</h3><p>I am especially interested in the look and feel of websites and want to add my own drawings to them.</p></li>
+      </ul>
+    </section>
+
+    <section id="projects" data-section="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="sections.projects.title">Projects</h2>
+      <p class="lead" data-i18n="sections.projects.lead">Work that shows my skills.</p>
+      <ul class="cards" data-list="content.projects">
+        <li class="card"><h3>This personal website</h3><p>A small trilingual (Kazakh, Russian, English) site made for a Software Engineering course. I wrote the content and made the decisions; AI helped with the code, and every step is documented in the repository.</p></li>
+      </ul>
+    </section>
+
+    <section id="plans" data-section="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="sections.plans.title">Plans</h2>
+      <p class="lead" data-i18n="sections.plans.lead">What I want to study and do next.</p>
+      <ul class="cards" data-list="content.plans">
+        <li class="card"><h3>Career</h3><p>I want to build a stable career in IT, especially in front-end development.</p></li>
+        <li class="card"><h3>Further study</h3><p>After my bachelor&#39;s degree I plan to study for a master&#39;s degree to deepen my skills.</p></li>
+      </ul>
+    </section>
+
+    <section id="contact" data-section="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="sections.contact.title">Contact</h2>
+      <p class="lead" data-i18n="sections.contact.lead">The safest way to reach me.</p>
+      <ul class="cards" data-list="content.contact">
+        <li class="card"><h3>GitHub</h3><p>Code and projects.</p><p><a href="https://github.com/Synbat07" target="_blank" rel="noopener noreferrer">github.com/Synbat07<span class="visually-hidden"> (opens in a new tab)</span></a></p></li>
+      </ul>
+    </section>
+
+    <section id="privacy" data-section="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="sections.privacy.title">Privacy</h2>
+      <p class="lead" data-i18n="sections.privacy.lead">What this site publishes and what it does not.</p>
+      <ul class="cards" data-list="content.privacy">
+        <li class="card"><h3>What is published</h3><p>Only information I chose to share: my studies at KBTU, subjects, activities, projects and plans.</p></li>
+        <li class="card"><h3>What is not published</h3><p>No phone number, home address, grades, documents or private photos appear on this site.</p></li>
+        <li class="card"><h3>Cookies and tracking</h3><p>This site uses no analytics, advertising or tracking cookies. Your browser only remembers the language you selected.</p></li>
+        <li class="card"><h3>Hosting</h3><p>The site is hosted by InfinityFree, which may process technical data such as IP addresses and may set its own technical cookies.</p></li>
+        <li class="card"><h3>Corrections and removal</h3><p>If you see a mistake or want something removed, use the contact link above.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="ui.footer">© 2026 Synbat. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="js/lang/en.js"></script>
+  <script src="js/lang/ru.js"></script>
+  <script src="js/lang/kk.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

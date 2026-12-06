@@ -1,0 +1,23 @@
+flowchart LR
+    subgraph Host["InfinityFree htdocs (HTTPS)"]
+        HTML["index.html<br/>semantic markup, data-section, data-testid"]
+        CSS["css/style.css<br/>tokens, responsive layout"]
+        APP["js/app.js<br/>language, lists, menu"]
+        EN["js/lang/en.js"]
+        RU["js/lang/ru.js"]
+        KK["js/lang/kk.js"]
+        ICON["favicon.svg"]
+    end
+    subgraph Browser["Visitor's browser"]
+        LS[("localStorage<br/>key: site-lang")]
+    end
+    HTML --> CSS
+    HTML --> APP
+    HTML --> EN
+    HTML --> RU
+    HTML --> KK
+    HTML --> ICON
+    APP --> EN
+    APP --> RU
+    APP --> KK
+    APP <--> LS

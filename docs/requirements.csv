@@ -1,0 +1,48 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch between Kazakh, Russian and English from every main page",high,1
+FR-02,FR,,Home section introduces the site owner in a few sentences,high,1
+FR-03,FR,,"Education section presents KBTU, the major and the previous high school",high,1
+FR-04,FR,,Subjects section lists completed subjects or a learning portfolio with accurate descriptions,high,1
+FR-05,FR,,"Activities section presents hobbies, achievements and extracurricular activities",medium,1
+FR-06,FR,,"Projects section shows projects or evidence of skills, with links only when safe to publish",medium,2
+FR-07,FR,,Plans section describes future study or career plans,medium,2
+FR-08,FR,,Contact section offers a contact method that does not expose unnecessary personal data,high,1
+FR-09,FR,,"Privacy section states what is published, what is not collected and what is omitted",high,1
+FR-10,FR,,"Navigation lets the visitor reach every section, including through a mobile menu",high,1
+FR-11,FR,,The chosen language is remembered and can be set with a link parameter,medium,2
+FR-12,FR,,The site is published at a public HTTPS URL on free hosting,high,2
+NFR-01,NFR,,Responsiveness: the layout works from 375 px to 1440 px wide without horizontal scrolling,high,1
+NFR-02,NFR,,Usability: any section is reachable in at most two interactions and the language buttons are always visible or one tap away,medium,1
+NFR-03,NFR,,"Accessibility: semantic landmarks, alt text on every image, visible keyboard focus and text contrast of at least 4.5:1",high,1
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents, private identifiers or private photos; no analytics or tracking cookies",high,1
+NFR-05,NFR,,"Security: HTTPS only, no http:// assets, no secrets in the repository or its history, translations inserted as text and never as HTML",high,2
+NFR-06,NFR,,"Performance: first load transfers at most 500 KB excluding the owner's photo, with no render-blocking third-party resources",medium,2
+NFR-07,NFR,,"Maintainability: content is separated from presentation (translation dictionaries, CSS variables) and README.md and AGENTS.md describe commands and conventions",medium,2
+NFR-08,NFR,,"Compatibility: the site works in current Chromium, Firefox and WebKit browsers",medium,2
+US-01,US,FR-01,"As a visitor I want to switch the site language so that I can read it in Kazakh, Russian or English",high,1
+AC-01,AC,US-01,"Given any main page, When I select KK, RU or EN in turn, Then all visible text is in the chosen language and <html lang> becomes kk, ru or en",high,1
+AC-02,AC,US-01,"Given the page in any language, When I switch language, Then I stay on the same section and no untranslated keys or empty labels are visible",high,1
+AC-03,AC,US-01,"Given any language, When the page is shown, Then the document title and meta description are in that language",medium,1
+US-02,US,FR-11,As a returning visitor I want my language to be remembered so that I do not have to choose it again,medium,2
+AC-04,AC,US-02,"Given I selected Kazakh, When I reload or reopen the site, Then it opens in Kazakh",medium,2
+AC-05,AC,US-02,"Given the URL parameter lang=en, When the page opens, Then English is shown; Given an unsupported value such as lang=xx, Then the default language is shown without errors",medium,2
+US-03,US,FR-03,As an admissions reviewer I want to find the education details quickly,high,1
+AC-06,AC,US-03,"Given the home page, When I choose Education in the navigation, Then the Education section shows KBTU, the major and the previous high school",high,1
+US-04,US,FR-04,As a reviewer I want accurate descriptions of completed subjects so that I can judge the learning portfolio,high,1
+AC-07,AC,US-04,"Given the Subjects section, When I read it in any language, Then every listed subject has a title and a short description",high,1
+US-05,US,FR-10,As a phone user I want a mobile menu so that I can navigate on a small screen,high,1
+AC-08,AC,US-05,"Given a 375 px wide screen, When the page loads, Then there is no horizontal scrolling",high,1
+AC-09,AC,US-05,"Given a 375 px wide screen, When I tap the menu button and choose a link, Then the menu closes and the matching section is shown",high,1
+US-06,US,FR-08,As a visitor I want to contact the owner without the site exposing private data,high,1
+AC-10,AC,US-06,"Given the Contact section, When I look for a way to get in touch, Then I find a working contact link and no phone number or home address",high,1
+US-07,US,FR-09,As a privacy-conscious visitor I want to read a privacy statement,high,1
+AC-11,AC,US-07,"Given the Privacy section, When I read it, Then it states what is published, that no tracking is used and how to ask for a correction or removal",high,1
+US-08,US,FR-06,As a visitor I want to open project links safely,medium,2
+AC-12,AC,US-08,"Given the Projects section, When I click an external link, Then it uses HTTPS and opens in a new tab with rel=""noopener noreferrer""",medium,2
+US-09,US,FR-10,As a visitor who uses a keyboard or a screen reader I want to operate and understand the site without a mouse,high,1
+AC-13,AC,US-09,"Given the page is loaded, When I press Tab repeatedly, Then focus moves in a logical order through the language buttons, the navigation links and the menu button with a visible focus indicator, and Enter or Space activates them",high,1
+AC-14,AC,US-09,"Given any image on the site, When I inspect it, Then it has alt text (or an empty alt if it is purely decorative)",high,1
+US-10,US,FR-02,As a visitor I want a clear first impression of the site owner,high,1
+AC-15,AC,US-10,"Given the home page on a desktop screen, When it opens, Then the title, a short introduction and the language buttons are visible without scrolling",high,1
+US-11,US,FR-12,As a visitor I want to open the site on the public internet without warnings or broken pages,high,2
+AC-16,AC,US-11,"Given the public URL, When I open every section and asset in all three languages, Then the page loads over HTTPS with no broken links, missing files or http:// resources",high,2

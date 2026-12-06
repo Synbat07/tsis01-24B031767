@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 900" role="img" aria-label="Desktop wireframe">
+<rect width="960" height="900" fill="#f5f5f5"/>
+<text x="20" y="28" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" fill="#222">Desktop wireframe (1280 px wide, scaled)</text>
+<rect x="20" y="44" width="920" height="56" rx="6" fill="#e8e8e8" stroke="#555" stroke-width="1.5"/>
+<rect x="34" y="56" width="32" height="32" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="50.0" y="76.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#222">S</text>
+<text x="76" y="78" font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#222">Synbat</text>
+<rect x="190" y="60" width="50.0" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="215.0" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">About</text>
+<rect x="246.0" y="60" width="78.8" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="285.4" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Education</text>
+<rect x="330.8" y="60" width="71.6" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="366.6" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Subjects</text>
+<rect x="408.4" y="60" width="86.0" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="451.4" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Activities</text>
+<rect x="500.4" y="60" width="71.6" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="536.1999999999999" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Projects</text>
+<rect x="578.0" y="60" width="50.0" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="603.0" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Plans</text>
+<rect x="634.0" y="60" width="64.4" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="666.2" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Contact</text>
+<rect x="704.4" y="60" width="64.4" height="24" rx="12" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="736.6" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">Privacy</text>
+<rect x="826" y="58" width="28" height="28" rx="14" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="840.0" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">KK</text>
+<rect x="858" y="58" width="28" height="28" rx="14" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="872.0" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">RU</text>
+<rect x="890" y="58" width="34" height="28" rx="14" fill="#ccc" stroke="#555" stroke-width="1.5"/><text x="907.0" y="75.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#222">EN</text>
+<rect x="20" y="116" width="920" height="150" rx="6" fill="#fff" stroke="#555" stroke-width="1.5"/>
+<text x="44" y="148" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="start" fill="#222">STUDYING AT KBTU</text>
+<text x="44" y="190" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" fill="#222">Hello, I'm Synbat</text>
+<text x="44" y="226" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#222">Short introduction (2-3 sentences)</text>
+<text x="24" y="286" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Education</text>
+<rect x="20" y="298" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="167.0" y="333.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="330" y="298" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="477.0" y="333.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="640" y="298" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="787.0" y="333.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<text x="24" y="386" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Subjects</text>
+<rect x="20" y="398" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="167.0" y="433.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="330" y="398" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="477.0" y="433.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="640" y="398" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="787.0" y="433.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<text x="24" y="486" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Activities and interests</text>
+<rect x="20" y="498" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="167.0" y="533.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="330" y="498" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="477.0" y="533.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="640" y="498" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="787.0" y="533.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<text x="24" y="586" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Projects</text>
+<rect x="20" y="598" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="167.0" y="633.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="330" y="598" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="477.0" y="633.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="640" y="598" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="787.0" y="633.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<text x="24" y="686" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Plans</text>
+<rect x="20" y="698" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="167.0" y="733.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="330" y="698" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="477.0" y="733.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<rect x="640" y="698" width="294" height="62" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="787.0" y="733.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">card: title + text</text>
+<text x="24" y="786" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Contact</text>
+<rect x="20" y="798" width="294" height="46" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="167.0" y="825.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">link (GitHub)</text>
+<text x="334" y="786" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#222">Privacy</text>
+<rect x="330" y="798" width="600" height="46" rx="8" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="630.0" y="825.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">5 cards: published, not published, cookies, hosting, corrections</text>
+<rect x="20" y="862" width="920" height="36" rx="6" fill="#e8e8e8" stroke="#555" stroke-width="1.5"/><text x="480.0" y="884.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#222">Footer</text>
+</svg>

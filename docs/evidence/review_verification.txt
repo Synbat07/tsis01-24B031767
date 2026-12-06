@@ -1,0 +1,12 @@
+F-01 .lang overflow: hidden
+F-03 last nav link bottom: 492 viewport height: 375 -> UNREACHABLE
+F-04 width 768: header 107px, projects heading top 228px -> visible
+F-04 width 900: header 107px, projects heading top 224px -> visible
+F-04 width 1024: header 107px, projects heading top 242px -> visible
+F-04 width 1100: header 107px, projects heading top 263px -> visible
+F-04 width 1280: header 107px, projects heading top 224px -> visible
+F-12 first load, nothing chosen, stored = en
+F-12 saved kk, opened ?lang=xx, stored = en
+F-14 kk break-word variant scrollWidth/clientWidth: [375, 375]
+F-14 ru break-word variant scrollWidth/clientWidth: [375, 375]
+F-14 en break-word variant scrollWidth/clientWidth: [375, 375]

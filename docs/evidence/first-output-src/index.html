@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synbat | Personal website</title>
+  <meta name="description" content="Personal website of Synbat: education, subjects, activities, projects and plans.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#intro">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-name" data-i18n="meta.brand">Synbat</span>
+      </a>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.languageGroup">
+          <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk" aria-label="Қазақша" aria-pressed="false">KK</button>
+          <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="false">RU</button>
+          <button type="button" data-testid="lang-en" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        </div>
+        <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n="ui.menu">Menu</button>
+      </div>
+    </div>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:ui.navLabel">
+      <ul>
+        <li><a href="#intro" data-i18n="nav.intro">About</a></li>
+        <li><a href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript><p class="notice">This site uses JavaScript to switch between Kazakh, Russian and English.</p></noscript>
+
+    <section id="intro" data-section="intro" class="hero" aria-labelledby="intro-title">
+      <p class="eyebrow" data-i18n="intro.eyebrow">Studying at KBTU</p>
+      <h1 id="intro-title" data-i18n="intro.title">Hello, I'm Synbat</h1>
+      <p class="lead" data-i18n="intro.lead">Welcome to my personal website.</p>
+    </section>
+
+    <section id="education" data-section="education" aria-labelledby="education-title">
+      <h2 id="education-title" data-i18n="sections.education.title">Education</h2>
+      <p class="lead" data-i18n="sections.education.lead">My education: university and previous school.</p>
+      <ul class="cards" data-list="content.education"></ul>
+    </section>
+
+    <section id="subjects" data-section="subjects" aria-labelledby="subjects-title">
+      <h2 id="subjects-title" data-i18n="sections.subjects.title">Subjects</h2>
+      <p class="lead" data-i18n="sections.subjects.lead">Selected courses I have completed and what they covered.</p>
+      <ul class="cards" data-list="content.subjects"></ul>
+    </section>
+
+    <section id="activities" data-section="activities" aria-labelledby="activities-title">
+      <h2 id="activities-title" data-i18n="sections.activities.title">Activities and interests</h2>
+      <p class="lead" data-i18n="sections.activities.lead">Hobbies, achievements and extracurricular activities.</p>
+      <ul class="cards" data-list="content.activities"></ul>
+    </section>
+
+    <section id="projects" data-section="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="sections.projects.title">Projects</h2>
+      <p class="lead" data-i18n="sections.projects.lead">Work that shows my skills.</p>
+      <ul class="cards" data-list="content.projects"></ul>
+    </section>
+
+    <section id="plans" data-section="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="sections.plans.title">Plans</h2>
+      <p class="lead" data-i18n="sections.plans.lead">What I want to study and do next.</p>
+      <ul class="cards" data-list="content.plans"></ul>
+    </section>
+
+    <section id="contact" data-section="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="sections.contact.title">Contact</h2>
+      <p class="lead" data-i18n="sections.contact.lead">The safest way to reach me.</p>
+      <ul class="cards" data-list="content.contact"></ul>
+    </section>
+
+    <section id="privacy" data-section="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="sections.privacy.title">Privacy</h2>
+      <p class="lead" data-i18n="sections.privacy.lead">What this site publishes and what it does not.</p>
+      <ul class="cards" data-list="content.privacy"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="ui.footer">© 2026 Synbat. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="js/lang/en.js"></script>
+  <script src="js/lang/ru.js"></script>
+  <script src="js/lang/kk.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
