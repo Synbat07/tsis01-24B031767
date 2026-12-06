@@ -23,7 +23,7 @@ window.SITE_TEXT.en = {
     lead: 'I study Information Systems at KBTU. I love drawing and creating things, which is why I am drawn to front-end development and design. I want to build a stable career in IT.'
   },
   sections: {
-    education: { title: 'Education', lead: 'My education: university and previous school.' },
+    education: { title: 'Education', lead: 'My education: university and study programme.' },
     subjects: { title: 'Subjects', lead: 'Selected courses I have completed and what they covered.' },
     activities: { title: 'Activities and interests', lead: 'Hobbies, achievements and extracurricular activities.' },
     projects: { title: 'Projects', lead: 'Work that shows my skills.' },
